@@ -1,0 +1,27 @@
+.main-nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  transition: color 200ms ease;
+}
+
+.main-nav a:hover {
+  color: #111827;
+}
+
+.active-link {
+  color: #2563eb;
+  font-weight: 700;
+  border-bottom: 2px solid #2563eb;
+}
+
+.page-content {
+  padding: 1rem;
+}

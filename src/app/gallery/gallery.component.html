@@ -1,0 +1,30 @@
+<section class="gallery-header">
+  <h2>Galería</h2>
+
+  <div class="gallery-actions">
+    <button
+      routerLink="artists"
+      (mouseenter)="onEnterArtists()"
+      (mouseleave)="onLeaveArtists()"
+      [ngClass]="{ 'btn-hover-artists': hoverArtists }"
+      class="gallery-btn"
+    >
+      Artistas
+    </button>
+
+    <button
+      routerLink="paints"
+      (mouseenter)="onEnterPaints()"
+      (mouseleave)="onLeavePaints()"
+      [ngClass]="{ 'btn-hover-paints': hoverPaints }"
+      class="gallery-btn"
+    >
+      Pinturas
+    </button>
+  </div>
+</section>
+
+<section class="gallery-content">
+  <!-- Contenido de la ruta hija activa -->
+  <router-outlet></router-outlet>
+</section>

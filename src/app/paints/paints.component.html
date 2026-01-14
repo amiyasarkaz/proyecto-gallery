@@ -1,0 +1,14 @@
+<h3>Pinturas</h3>
+
+<div class="grid">
+  <figure
+    class="tile"
+    *ngFor="let p of paints; let i = index"
+    (mouseenter)="onEnter(i)"
+    (mouseleave)="onLeave()"
+    [ngClass]="{ 'tile-hover': hoverIndex === i }"
+  >
+    <img [src]="p.img" [alt]="p.title" />
+    <figcaption class="title">{{ p.title }}</figcaption>
+  </figure>
+</div>
